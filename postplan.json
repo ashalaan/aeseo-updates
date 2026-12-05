@@ -1,5 +1,5 @@
 {
- "version": "2026-w50-v1",
+ "version": "2026-w50-v2",
  "generated": "2026-12-05",
  "by": "Claude",
  "posts": [
@@ -267,6 +267,44 @@
    "cta": {
     "type": "LEARN_MORE",
     "url": "https://slotenmakervenloregio.nl/blog/meerpuntssluiting-klemt-tegelen-belfeld/"
+   }
+  },
+  {
+   "id": "w50-lokaal-1",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-06T11:12:00+01:00",
+   "text": "Buitengesloten in Maasniel of de Roermondse binnenstad? Bel 0475 304 300. We komen dag en nacht, ook in het weekend, en openen een dichtgevallen deur meestal zonder schade, vanaf €99. U hoort de prijs aan de telefoon, voordat we op pad gaan.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w50-lokaal-2",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-08T11:12:00+01:00",
+   "text": "Gaat de sleutel in Swalmen of Asselt steeds stroever in het slot? Wacht niet tot hij afbreekt. Vaak is het slot versleten of zit er vuil in de cilinder. Wij kijken wat er nodig is: soms is schoonmaken genoeg, anders plaatsen we een nieuwe SKG-cilinder. U hoort vooraf wat het kost.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondlokaal.nl/slotenmaker-swalmen/"
+   }
+  },
+  {
+   "id": "w50-lokaal-3",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-10T11:12:00+01:00",
+   "text": "Auto op slot met de sleutel nog binnen, bijvoorbeeld bij de supermarkt in Herten of op de parkeerplaats van het Designer Outlet in Roermond? Bel 0475 304 300. We openen de auto zonder het slot of de ruit te beschadigen, vanaf €99. Ook 's avonds en in het weekend.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w50-lokaal-4",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-12T11:12:00+01:00",
+   "text": "Ingebroken in Melick of Herkenbosch? Bel eerst de politie, daarna ons. We maken uw woning dezelfde dag of nacht weer afsluitbaar, zetten een nieuwe cilinder of noodvoorziening en adviseren hoe u het in de toekomst beter beveiligt. Voor de verzekering krijgt u een factuur met wat er gedaan is.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondlokaal.nl/inbraakschade-herstellen/"
    }
   }
  ]
