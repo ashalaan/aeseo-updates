@@ -1,5 +1,5 @@
 {
- "version": "2026-w50-v2",
+ "version": "2026-w50-v3",
  "generated": "2026-12-05",
  "by": "Claude",
  "posts": [
@@ -276,7 +276,8 @@
    "text": "Buitengesloten in Maasniel of de Roermondse binnenstad? Bel 0475 304 300. We komen dag en nacht, ook in het weekend, en openen een dichtgevallen deur meestal zonder schade, vanaf €99. U hoort de prijs aan de telefoon, voordat we op pad gaan.",
    "cta": {
     "type": "CALL"
-   }
+   },
+   "approved": true
   },
   {
    "id": "w50-lokaal-2",
@@ -286,7 +287,8 @@
    "cta": {
     "type": "LEARN_MORE",
     "url": "https://slotenmakerroermondlokaal.nl/slotenmaker-swalmen/"
-   }
+   },
+   "approved": true
   },
   {
    "id": "w50-lokaal-3",
@@ -307,5 +309,21 @@
     "url": "https://slotenmakerroermondlokaal.nl/inbraakschade-herstellen/"
    }
   }
+ ],
+ "approve": [
+  "a0a62fc1-7b33-4210-97b5-842f3c643dab",
+  "6f16cd16-ec72-42ee-8d8d-03147e97a1e1",
+  "327d9807-1c83-4351-b0f9-76bf83802665",
+  "631c8dd8-0d8c-4a3f-b118-26bcaa597cf2",
+  "f8585ee0-9c27-43a7-acf3-ac9896b022bd",
+  "961d54cf-4bfa-471e-872f-a4d10eeafcdd",
+  "a9d6d3cd-f5b1-4d3e-aebf-0d58c4f8b23d",
+  "5dfad8ee-2d1c-4225-abb6-133c0931890d",
+  "774e8a67-5452-4386-8ed0-d3050fa3f716",
+  "492a7e29-560c-483a-a059-5c92d6556aaa",
+  "b0078403-4187-481d-8a23-baaadd63934a",
+  "463fb0bf-1275-4e5e-8699-371a50e47528",
+  "e09a7830-b234-45e8-97e4-c7de89c484e7",
+  "4ca4be37-4f60-42e2-b670-5d20f5e2b794"
  ]
 }
