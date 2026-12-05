@@ -1,5 +1,5 @@
 {
- "version": "2026-w50-v5",
+ "version": "2026-w50-v6",
  "generated": "2026-12-05",
  "by": "Claude",
  "posts": [
@@ -329,7 +329,6 @@
   "f71e2d84-e71d-4e40-a1cc-5f8292229374"
  ],
  "retry": [
-  "5dfad8ee-2d1c-4225-abb6-133c0931890d",
   "e09a7830-b234-45e8-97e4-c7de89c484e7",
   "4ca4be37-4f60-42e2-b670-5d20f5e2b794"
  ]
