@@ -1,834 +1,666 @@
 {
- "version": "2026-w51-v2-img1",
- "generated": "2026-12-12",
+ "version": "2026-w52-v1",
+ "generated": "2026-12-19",
  "by": "Claude",
- "approve": [
-  "a0a62fc1-7b33-4210-97b5-842f3c643dab",
-  "6f16cd16-ec72-42ee-8d8d-03147e97a1e1",
-  "327d9807-1c83-4351-b0f9-76bf83802665",
-  "631c8dd8-0d8c-4a3f-b118-26bcaa597cf2",
-  "f8585ee0-9c27-43a7-acf3-ac9896b022bd",
-  "961d54cf-4bfa-471e-872f-a4d10eeafcdd",
-  "a9d6d3cd-f5b1-4d3e-aebf-0d58c4f8b23d",
-  "5dfad8ee-2d1c-4225-abb6-133c0931890d",
-  "774e8a67-5452-4386-8ed0-d3050fa3f716",
-  "492a7e29-560c-483a-a059-5c92d6556aaa",
-  "b0078403-4187-481d-8a23-baaadd63934a",
-  "463fb0bf-1275-4e5e-8699-371a50e47528",
-  "e09a7830-b234-45e8-97e4-c7de89c484e7",
-  "4ca4be37-4f60-42e2-b670-5d20f5e2b794",
-  "3720d1ae-a0c4-45de-89d6-0e6b01a0779d",
-  "f71e2d84-e71d-4e40-a1cc-5f8292229374"
- ],
+ "approve": [],
  "retry": [],
  "posts": [
   {
-   "id": "w51-maastricht-1",
+   "id": "w52-maastricht-1",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-13T10:00:00+01:00",
-   "text": "Na een avond in het Sphinxkwartier of in Boschpoort blijkt de autosleutel nog in het contact te liggen, terwijl de portieren dicht zijn. Bel 043 200 5333. We maken uw auto open zonder het lakwerk of de ruit te raken, vanaf €99. Voorrijden zit erbij en het bedrag noemen we voordat we komen.",
+   "at": "2026-12-20T10:00:00+01:00",
+   "text": "Zondagochtend in Wittevrouwenveld de krant gehaald en de deur zat al dicht, met de sleutels aan het haakje binnen? Bel 043 200 5333. We openen de deur vanaf €99 en meestal zonder dat er iets aan het slot gebeurt. Voorrijden is inbegrepen en u hoort de prijs voordat we komen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-maastricht-2",
+   "id": "w52-maastricht-2",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-14T10:00:00+01:00",
-   "text": "Een voordeur in Meerssen of Rothem die u met de schouder dicht moet duwen voordat de sleutel draait, heeft meestal een meerpuntssluiting die niet meer goed uitlijnt. Hoe langer u doorduwt, hoe meer slijtage. Wij stellen de sluiting bij of vervangen hem, met de prijs vooraf en voorrijden inbegrepen. Op de pagina over meerpuntssluitingen leest u waar u zelf op kunt letten.",
+   "at": "2026-12-21T10:00:00+01:00",
+   "text": "Woont u in Eijsden, Mesch of Oost-Maarland en valt de deur weleens in de klink terwijl u buiten bent? In ons blog leest u wat u eerst zelf kunt proberen, welke deuren vaak zonder schade opengaan en wanneer het verstandig is ons te bellen. Deur openen kost vanaf €99, voorrijden inbegrepen.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakermaastrichtregio.nl/diensten/meerpuntssluiting/"
+    "url": "https://slotenmakermaastrichtregio.nl/blog/buitengesloten-eijsden-mesch-oost-maarland/"
    }
   },
   {
-   "id": "w51-maastricht-3",
+   "id": "w52-maastricht-3",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-15T10:00:00+01:00",
-   "text": "De sleutels van uw nieuwe huis in Eijsden, Oost-Maarland of Mesch zijn overhandigd, maar wie er verder nog een heeft, weet u niet. Wij zetten nieuwe cilinders in de buitendeuren, desgewenst allemaal op één sleutel. SKG** vanaf €109, SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen. Bel 043 200 5333 om een moment af te spreken.",
+   "at": "2026-12-22T10:00:00+01:00",
+   "text": "Een cilinder in Heer of Amby die alleen nog draait als u de sleutel er half uittrekt, laat u vaak op het slechtste moment in de steek. Bel 043 200 5333 voordat het slot helemaal vastzit. Een nieuwe SKG** cilinder plaatsen we vanaf €109, met de prijs vooraf en voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-maastricht-4",
+   "id": "w52-maastricht-4",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-16T10:00:00+01:00",
-   "text": "Vriest het 's nachts in Gronsveld en Rijckholt, dan zit er 's ochtends soms ijs in de cilinder van de voordeur. Forceer de sleutel niet, want juist dan breekt hij af. Wat wel helpt en wanneer u ons beter kunt laten komen, leest u op onze pagina voor Gronsveld. Blijft de deur dicht, dan openen we hem vanaf €99, voorrijden inbegrepen en met de prijs vooraf.",
+   "at": "2026-12-23T10:00:00+01:00",
+   "text": "In de week voor kerst is het druk in de binnenstad. Tassen in de ene hand, de deur van uw appartement in Wyck of op de Markt valt dicht, de sleutel ligt op tafel. Ons blog over buitengesloten in het centrum zegt wat u kunt doen bij een portiekdeur, een appartementsdeur en een deur met nachtslot.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakermaastrichtregio.nl/slotenmaker-gronsveld/"
+    "url": "https://slotenmakermaastrichtregio.nl/blog/buitengesloten-in-maastricht-centrum/"
    }
   },
   {
-   "id": "w51-maastricht-5",
+   "id": "w52-maastricht-5",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-17T10:00:00+01:00",
-   "text": "Met boodschappen in beide handen de deur laten dichtvallen in Wittevrouwenveld of Nazareth, terwijl de sleutels binnen op de kast liggen? Bel 043 200 5333. We komen dag en nacht en openen de deur in de meeste gevallen zonder schade, vanaf €99. Voorrijden zit in die prijs, die u hoort voordat we instappen.",
+   "at": "2026-12-24T10:00:00+01:00",
+   "text": "Kerstavond in Gronsveld of Cadier en Keer, de familie staat voor de deur en uw sleutel ligt nog op uw werk? Bel 043 200 5333. Ook op kerstavond openen we de deur vanaf €99, zonder toeslag, voorrijden inbegrepen. U hoort de prijs voordat we vertrekken.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-maastricht-6",
+   "id": "w52-maastricht-6",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-18T10:00:00+01:00",
-   "text": "Na een inbraak in Eijsden of Breust ziet u vaak als eerste een beschadigd kozijn of een afgebroken cilinder. Wij maken de deur dezelfde dag of nacht weer afsluitbaar en plaatsen een cilinder met kerntrekbeveiliging, SKG*** vanaf €129. U krijgt een factuur voor de verzekeraar. Op onze pagina over inbraakschade staat wat u het best kunt doen voordat wij er zijn.",
+   "at": "2026-12-25T10:00:00+01:00",
+   "text": "Eerste kerstdag en de achterdeur in Bemelen wil niet meer op slot, terwijl u morgen naar familie gaat? Bel 043 200 5333, ook vandaag. We zetten er een SKG*** cilinder met kerntrekbeveiliging in vanaf €129. Er komt geen feestdagentarief bij en voorrijden is inbegrepen.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakermaastrichtregio.nl/diensten/inbraakschade-reparatie/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-maastricht-7",
+   "id": "w52-maastricht-7",
    "profile": "Slotenmaker Maastricht & Regio",
-   "at": "2026-12-19T10:00:00+01:00",
-   "text": "Breekt de sleutel af in de deur van uw woning in Scharn of Heer, laat het restant dan zitten en draai niet verder. Bel 043 200 5333. We halen het stuk er zonder schade uit en plaatsen alleen een nieuwe cilinder als de oude beschadigd is, SKG** vanaf €109. Voorrijden inbegrepen, de prijs hoort u vooraf.",
+   "at": "2026-12-26T10:00:00+01:00",
+   "text": "Tweede kerstdag in Meerssen of Bunde de sleutel afgebroken in de voordeur? Laat het stuk zitten en draai niet verder. In ons blog leest u hoe we het eruit halen en wanneer de cilinder blijft zitten. Ook vandaag geldt de gewone prijs vanaf €99, voorrijden inbegrepen.",
    "cta": {
-    "type": "CALL"
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakermaastrichtregio.nl/blog/sleutel-afgebroken-in-slot-meerssen-bunde/"
    }
   },
   {
-   "id": "w51-weert-1",
+   "id": "w52-weert-1",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-13T10:09:00+01:00",
-   "text": "Fietssleutel kwijtgeraakt terwijl de fiets vaststaat in de stalling bij het station van Weert of aan de Markt? We openen ringsloten en kettingsloten zonder het frame of de spaken te beschadigen. Daarna kunt u gewoon wegfietsen, of we zetten er meteen een nieuw slot op. Op onze pagina over fietsslot openen leest u hoe dat gaat. De prijs hoort u vooraf.",
+   "at": "2026-12-20T10:09:00+01:00",
+   "text": "De voordeur in Tungelroy of Swartbroek dichtgetrokken bij het uitlaten van de hond, en de sleutels hangen binnen? Bel 0495 212 003. We werken vanuit Biemansstraat 306 in Weert en openen de deur vanaf €99. Voorrijden is inbegrepen en de prijs hoort u vooraf.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerweertregio.nl/fietsslot-openen/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-weert-2",
+   "id": "w52-weert-2",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-14T10:09:00+01:00",
-   "text": "Tankstop in Nederweert-Eind of boodschappen in Ospel, en de auto gaat dicht met de sleutel nog binnen? Bel 0495 212 003. Wij openen het portier zonder krassen en zonder een ruit in te slaan, vanaf €99. Voorrijden zit in dat bedrag, dat u hoort voordat we vertrekken, ook 's avonds en in het weekend.",
+   "at": "2026-12-21T10:09:00+01:00",
+   "text": "In december is het om half vijf al donker. Voor inbrekers is dat werktijd, vooral bij woningen waar duidelijk niemand thuis is. In ons blog leest u waarom het risico juist nu hoger is in Weert, Nederweert en Stramproy, en wat u met licht, sloten en een paar gewoontes zelf kunt doen.",
    "cta": {
-    "type": "CALL"
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerweertregio.nl/blog/seizoensgebonden-inbraakrisico/"
    }
   },
   {
-   "id": "w51-weert-3",
+   "id": "w52-weert-3",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-15T10:09:00+01:00",
-   "text": "Sporen van inbraak aan de achterdeur in Molenakker of Graswinkel? Bel eerst de politie, daarna 0495 212 003. We zorgen dat de woning dezelfde dag of nacht weer goed dicht kan en plaatsen een cilinder met kerntrekbeveiliging, SKG*** vanaf €129. De factuur kunt u gebruiken voor uw verzekering, voorrijden is inbegrepen.",
+   "at": "2026-12-22T10:09:00+01:00",
+   "text": "Een voordeur in Budel die u alleen dicht krijgt als u er met de schouder tegenaan leunt, heeft meestal een meerpuntssluiting die is gaan zakken. Bel 0495 212 003. We stellen hem bij of vervangen het mechaniek, prijs op aanvraag en altijd vooraf, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-weert-4",
+   "id": "w52-weert-4",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-16T10:09:00+01:00",
-   "text": "Bij het opruimen voor de feestdagen een oude kluis gevonden in Budel of Gastel, maar niemand kent de code nog? Wij openen kluizen vanaf €159 en doen dat zo, dat u de kluis daarna waar mogelijk weer kunt gebruiken. Voorrijden inbegrepen, de prijs hoort u vooraf. In ons blog over een vergeten kluiscode leest u wat u eerst zelf kunt proberen.",
+   "at": "2026-12-23T10:09:00+01:00",
+   "text": "Met kerst staat de deur vaker open en dicht dan anders: boodschappen, bezoek, even de container buiten. In Nederweert valt hij dan zo achter u dicht. Ons nieuwe blog vertelt wat u zelf kunt doen en wat het kost: ook op de feestdagen vanaf €99, voorrijden inbegrepen, zonder toeslag.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakerweertregio.nl/blog/kluis-code-vergeten/"
+    "url": "https://slotenmakerweertregio.nl/blog/buitengesloten-feestdagen-nederweert/"
    }
   },
   {
-   "id": "w51-weert-5",
+   "id": "w52-weert-5",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-17T10:09:00+01:00",
-   "text": "Verhuisd naar Budschop of het centrum van Nederweert? Vervang de cilinders voordat u er echt woont, dan weet u zeker wie er binnen kan. Wij plaatsen SKG** cilinders vanaf €109 of SKG*** met kerntrekbeveiliging vanaf €129, op verzoek met één sleutel voor voor- en achterdeur. Voorrijden zit erbij. Op onze pagina voor Budschop staat wat we nog meer doen.",
+   "at": "2026-12-24T10:09:00+01:00",
+   "text": "Kerstavond en u staat in Altweerterheide of Laar voor een dichte deur? Bel 0495 212 003. We komen ook vanavond en openen de deur vanaf €99, dezelfde prijs als op een gewone dinsdag. Voorrijden is inbegrepen en u weet het bedrag voordat we rijden.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerweertregio.nl/slotenmaker-budschop/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-weert-6",
+   "id": "w52-weert-6",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-18T10:09:00+01:00",
-   "text": "Stond u in Budel-Schoot of Maarheeze ineens buiten, met de sleutels nog binnen aan de haak? Bel 0495 212 003, ook midden in de nacht. Een dichtgevallen deur maken we meestal open zonder schade, vanaf €99 en met voorrijden inbegrepen. Wat het kost, spreken we af voordat we de auto instappen.",
+   "at": "2026-12-25T10:09:00+01:00",
+   "text": "Op eerste kerstdag op weg naar familie in Stramproy en de autosleutel ligt in de dichte auto? Bel 0495 212 003. We openen de auto vanaf €99 zonder schade aan ruit of lak. Geen feestdagentarief, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-weert-7",
+   "id": "w52-weert-7",
    "profile": "Slotenmaker Weert & Regio",
-   "at": "2026-12-19T10:09:00+01:00",
-   "text": "Druk met kerstinkopen en de sleutelbos kwijtgeraakt? Leg een reservesleutel bij buren of familie in Laar of Tungelroy, niet onder een bloempot. Staat u toch buiten, bel 0495 212 003. We openen de deur vanaf €99, voorrijden inbegrepen, en vervangen als u wilt de cilinder, zodat een gevonden sleutel nergens meer op past.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittard-1",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-13T10:18:00+01:00",
-   "text": "Gaat de achterdeur in Echt of Slek alleen nog op slot als u hard tegen de deur duwt? Bij een meerpuntssluiting betekent dat meestal dat de deur iets is verzakt of het sluitwerk scheef zit. In ons blog over een klemmende meerpuntssluiting leest u wat u zelf kunt nakijken. Bijstellen of vervangen doen we met de prijs vooraf en voorrijden inbegrepen.",
+   "at": "2026-12-26T10:09:00+01:00",
+   "text": "Bij inbraak in Budel en omgeving komt de dader vaak via de achterkant: tuindeur, schuur, keukendeur. Met de feestdagen, als u een paar dagen weg bent, is dat het moment om die deuren na te lopen. In ons blog staat waar u op let, van cilinder tot scharnieren. Advies aan huis kan ook.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakersittardregio.nl/blog/meerpuntssluiting-klemt-echt/"
+    "url": "https://slotenmakerweertregio.nl/blog/achterdeur-tuindeur-beveiligen-budel/"
    }
   },
   {
-   "id": "w51-sittard-2",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-14T10:18:00+01:00",
-   "text": "Sleutels binnen en de deur dicht, in Geleen-Zuid of Lindenheuvel? Bel 046 206 0004. We komen dag en nacht en krijgen de deur in de meeste gevallen open zonder iets te breken, vanaf €99. Voorrijden is inbegrepen en het bedrag spreken we af voordat we vertrekken.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittard-3",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-15T10:18:00+01:00",
-   "text": "Een kluis in Born of Obbicht die niet meer reageert, omdat de batterij leeg is of de code niet meer werkt? Bel 046 206 0004. We openen kluizen vanaf €159 en doen dat waar het kan zonder de kluis te vernielen. Voorrijden zit in de prijs, die u vooraf hoort, ook in het weekend.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittard-4",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-16T10:18:00+01:00",
-   "text": "Brak de sleutel af in de cilinder van uw voordeur in Broeksittard of de Baandert? Pak geen lijm of schroevendraaier, daarmee raakt het slot vaak pas echt beschadigd. Wij halen het stuk eruit en plaatsen alleen een nieuwe cilinder als het nodig is, SKG** vanaf €109, voorrijden inbegrepen. Op de pagina over een afgebroken sleutel leest u hoe we werken.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakersittardregio.nl/sleutel-afgebroken/"
-   }
-  },
-  {
-   "id": "w51-sittard-5",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-17T10:18:00+01:00",
-   "text": "Bij het winkelcentrum in Geleen de auto dichtgeslagen terwijl de sleutel nog op de achterbank lag? We openen auto's zonder schade aan slot of ruit, vanaf €99, dag en nacht en met voorrijden inbegrepen. U hoort de prijs voordat we komen. Op onze pagina over auto openen staat hoe we te werk gaan.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakersittardregio.nl/auto-openen/"
-   }
-  },
-  {
-   "id": "w51-sittard-6",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-18T10:18:00+01:00",
-   "text": "Het wordt al vroeg donker in Kollenberg en Leyenbroek, en een huis waar geen licht brandt valt dan op. Trek de deur niet alleen dicht maar draai hem op slot, en laat een lamp op een tijdschakelaar aan. Wilt u een sterkere cilinder, SKG*** met kerntrekbeveiliging kost vanaf €129, voorrijden inbegrepen. Bel 046 206 0004.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittard-7",
-   "profile": "Slotenmaker Sittard & Regio",
-   "at": "2026-12-19T10:18:00+01:00",
-   "text": "Net de sleutels gekregen van een woning in Limbricht of Einighausen? Een schilder, de makelaar of de vorige eigenaar kan nog een exemplaar hebben. Bel 046 206 0004 en we zetten nieuwe cilinders in de deuren, SKG** vanaf €109 of SKG*** vanaf €129. Alles op dezelfde sleutel kan ook. Het voorrijden rekenen we niet apart en u weet vooraf wat het kost.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-rr-1",
+   "id": "w52-rr-1",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-13T10:27:00+01:00",
-   "text": "In de middag wordt het al schemerig in Stevensweert en Ohé en Laak. Een deur die alleen dichtgetrokken is, is voor een inbreker veel makkelijker open dan een deur die op slot is gedraaid. Draai daarom altijd de sleutel om, ook als u maar even weg bent. Een cilinder met kerntrekbeveiliging, SKG***, plaatsen we vanaf €129. Bel 0475 260 700.",
+   "at": "2026-12-20T10:27:00+01:00",
+   "text": "In Leeuwen of Maasniel de deur achter u dicht laten vallen met de sleutels nog op de trap? Bel 0475 260 700. We openen de deur vanaf €99, meestal zonder schade aan het slot. Voorrijden is inbegrepen en het bedrag hoort u voordat we komen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-rr-2",
+   "id": "w52-rr-2",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-14T10:27:00+01:00",
-   "text": "Wisselt uw huurwoning in Maasbracht of Linne van bewoner, dan is een nieuwe cilinder in de voordeur de enige manier om zeker te weten dat oude sleutels niet meer passen. We plaatsen SKG** cilinders vanaf €109 en SKG*** vanaf €129, voorrijden inbegrepen. Op onze pagina over sloten vervangen leest u welke cilinder bij uw deur past.",
+   "at": "2026-12-21T10:27:00+01:00",
+   "text": "Gaat u met kerst of oud en nieuw een paar dagen weg uit Maasbracht? Een deur die alleen is dichtgetrokken, gaat met een stukje plastic open. In ons nieuwe blog leest u wat u voor vertrek doet, van het nachtslot tot de cadeaus uit het zicht. Een SKG*** cilinder plaatsen we vanaf €129.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondregio.nl/sloten-vervangen/"
+    "url": "https://slotenmakerroermondregio.nl/blog/huis-afsluiten-feestdagen-maasbracht/"
    }
   },
   {
-   "id": "w51-rr-3",
+   "id": "w52-rr-3",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-15T10:27:00+01:00",
-   "text": "Tussen de witte huizen van Thorn de deur dichtgetrokken, met de sleutels nog in de jas aan de kapstok? Bel 0475 260 700, dag en nacht. We openen de deur meestal zonder schade, vanaf €99 inclusief voorrijden. De prijs hoort u voordat we op weg gaan.",
+   "at": "2026-12-22T10:27:00+01:00",
+   "text": "Draait de sleutel in uw voordeur in Swalmen steeds zwaarder? Wacht niet tot hij afbreekt. Bel 0475 260 700, dan kijken we of smeren genoeg is of dat de cilinder eruit moet. Een SKG** cilinder kost vanaf €109, voorrijden inbegrepen, prijs vooraf.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-rr-4",
+   "id": "w52-rr-4",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-16T10:27:00+01:00",
-   "text": "Bezoekt u de haven van Maasbracht en heeft u de auto dichtgedaan terwijl de sleutel nog in het dashboardkastje ligt? Ook in Wessem en Panheel komen we daarvoor langs. Auto openen kost vanaf €99, het voorrijden is meegerekend. Op onze pagina over auto openen leest u hoe we dat doen zonder krassen op het portier.",
+   "at": "2026-12-23T10:27:00+01:00",
+   "text": "Een afgebroken sleutel in de voordeur in Echt of Linne: veel mensen proberen het stuk er met een pincet uit te halen en duwen het daardoor dieper. In ons blog leest u wat u beter wel en niet doet en wat het kost. Sleutel verwijderen vanaf €99, voorrijden inbegrepen.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondregio.nl/auto-openen/"
+    "url": "https://slotenmakerroermondregio.nl/blog/sleutel-afgebroken-in-slot/"
    }
   },
   {
-   "id": "w51-rr-5",
+   "id": "w52-rr-5",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-17T10:27:00+01:00",
-   "text": "Een voordeur in Thorn of Heel die alleen op slot gaat als u hem stevig aantrekt? Dan loopt de meerpuntssluiting meestal aan, vaak doordat de deur iets is gaan hangen. Bijstellen is soms genoeg, anders vervangen we het slot. Prijs vooraf, voorrijden inbegrepen. Op de pagina over meerpuntssluitingen leest u wat u zelf kunt controleren.",
+   "at": "2026-12-24T10:27:00+01:00",
+   "text": "Kerstavond in Herten of Linne, de oven staat aan en de deur is dichtgevallen? Bel 0475 260 700. We komen ook vanavond en openen de deur vanaf €99. Op de feestdagen rekenen we geen toeslag, voorrijden is inbegrepen.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondregio.nl/meerpuntssluiting/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-rr-6",
+   "id": "w52-rr-6",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-18T10:27:00+01:00",
-   "text": "Inbraaksporen aan de achterdeur in Stevensweert? Bel eerst de politie en daarna 0475 260 700. We komen ook 's nachts, maken de deur weer afsluitbaar en plaatsen zo nodig een SKG*** cilinder met kerntrekbeveiliging vanaf €129. Voor uw verzekeraar krijgt u een factuur met wat we gedaan hebben. Voorrijden is inbegrepen.",
+   "at": "2026-12-25T10:27:00+01:00",
+   "text": "Met kerst valt een deur sneller dicht dan u denkt: kinderen die naar buiten rennen, een gast die de deur achter zich dichttrekt. In ons blog over buitengesloten met de feestdagen leest u wat u zelf probeert en wanneer u belt. Ook op eerste kerstdag vanaf €99, voorrijden inbegrepen.",
    "cta": {
-    "type": "CALL"
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondregio.nl/blog/buitengesloten-feestdagen/"
    }
   },
   {
-   "id": "w51-rr-7",
+   "id": "w52-rr-7",
    "profile": "Slotenmaker Roermond & Regio",
-   "at": "2026-12-19T10:27:00+01:00",
-   "text": "Een halve sleutel in uw hand en de andere helft in het slot, in Maasbracht of Linne? Bel 0475 260 700. Draai niet verder, dan halen wij het stuk er meestal uit zonder de cilinder te vernielen. Is hij toch beschadigd, dan plaatsen we een SKG** cilinder vanaf €109. Voorrijden zit erbij, de prijs hoort u vooraf.",
+   "at": "2026-12-26T10:27:00+01:00",
+   "text": "Tweede kerstdag terug van familie in Thorn of Stevensweert en de sleutel past niet meer of draait niet om? Bel 0475 260 700. We openen de deur en zetten zo nodig direct een nieuwe cilinder in, SKG** vanaf €109. Prijs vooraf, voorrijden inbegrepen, geen feestdagentarief.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-dsr-1",
+   "id": "w52-dsr-1",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-13T10:36:00+01:00",
-   "text": "Deur dicht en de sleutels binnen, in Vlodrop? Laat het slot met rust en probeer niet met een pasje te wrikken, want dan beschadigt u vaak de deur. In ons blog over buitengesloten staan leest u wat u in de eerste minuten het best kunt doen. Wij openen de deur dag en nacht, meestal zonder schade, vanaf €99 met voorrijden inbegrepen.",
+   "at": "2026-12-20T10:36:00+01:00",
+   "text": "Uitgesloten in Herkenbosch op een zondagmiddag? Bel De Slotenmaker Roermond op 0475 260 630. We openen de deur vanaf €99, voorrijden inbegrepen, en u hoort de prijs voordat we rijden. Een deur die alleen in de klink is gevallen, gaat bijna altijd open zonder schade.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-dsr-2",
+   "profile": "De Slotenmaker Roermond",
+   "at": "2026-12-21T10:36:00+01:00",
+   "text": "In de donkere weken rond kerst kijken inbrekers in Melick naar huizen waar niemand lijkt te zijn en naar deuren die alleen zijn dichtgetrokken. In ons nieuwe blog leest u hoe ze te werk gaan en wat u vooraf kunt doen, van nachtslot tot een SKG*** cilinder met kerntrekbeveiliging vanaf €129.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://deslotenmakerroermond.nl/blog/buitengesloten-wat-nu/"
+    "url": "https://deslotenmakerroermond.nl/blog/inbraak-kerst-melick/"
    }
   },
   {
-   "id": "w51-dsr-2",
+   "id": "w52-dsr-3",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-14T10:36:00+01:00",
-   "text": "Auto op slot in Herkenbosch of bij de Meinweg, met de sleutel nog binnen? Bel 0475 260 630. We openen uw auto zonder het slot of de ruit te beschadigen, vanaf €99 inclusief voorrijden. Ook als u na een wandeling pas laat terug bent bij de auto, zijn we bereikbaar en hoort u de prijs vooraf.",
+   "at": "2026-12-22T10:36:00+01:00",
+   "text": "Een schuurdeur of achterpoort in Vlodrop met een oud hangslot of een cilinder die al jaren buiten zit, is voor een inbreker een makkelijke ingang. Bel 0475 260 630 voor een nieuwe cilinder. SKG** vanaf €109, voorrijden inbegrepen en de prijs vooraf.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-dsr-3",
+   "id": "w52-dsr-4",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-15T10:36:00+01:00",
-   "text": "Geen sleutel meer bij de oude kluis op zolder, of reageert het cijferslot van de kluis in uw huis in Melick niet meer? Bel 0475 260 630. We openen kluizen vanaf €159 en werken zo dat de kluis waar mogelijk bruikbaar blijft. Voorrijden inbegrepen, en wat het kost spreken we af voordat we komen.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-dsr-4",
-   "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-16T10:36:00+01:00",
-   "text": "Gaat u wonen in Sint Odiliënberg? Een nieuwe cilinder in de voor- en achterdeur is dan een kleine moeite. In ons stappenplan over cilinder vervangen leest u hoe u de juiste maat bepaalt en wat SKG** en SKG*** betekenen. Wij plaatsen SKG** vanaf €109 en SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen.",
+   "at": "2026-12-23T10:36:00+01:00",
+   "text": "'s Nachts buitengesloten in Sint Odiliënberg, na een avond bij vrienden of een late dienst? In ons blog leest u wat u op dat moment kunt doen en waarom de prijs 's nachts niet anders is. Deur openen vanaf €99, ook na middernacht, voorrijden inbegrepen.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://deslotenmakerroermond.nl/blog/cilinder-vervangen-stappenplan/"
+    "url": "https://deslotenmakerroermond.nl/blog/s-nachts-buitengesloten-sint-odilienberg/"
    }
   },
   {
-   "id": "w51-dsr-5",
+   "id": "w52-dsr-5",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-17T10:36:00+01:00",
-   "text": "Sleutel afgebroken bij het openen van de voordeur in Herkenbosch? Bel 0475 260 630 en laat het stuk zitten. We trekken het er zonder schade uit en plaatsen alleen een nieuwe SKG** cilinder als de oude beschadigd is, vanaf €109. Voorrijden zit in de prijs, die u hoort voordat we komen, dag en nacht.",
+   "at": "2026-12-24T10:36:00+01:00",
+   "text": "Kerstavond in Melick, de gasten komen om zes uur en de voordeur is dichtgevallen met de sleutels binnen? Bel 0475 260 630. Ook vanavond openen we de deur vanaf €99, zonder feestdagentoeslag en met voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-dsr-6",
+   "id": "w52-dsr-6",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-18T10:36:00+01:00",
-   "text": "Moet u in Melick de deurkruk steeds verder omhoog trekken voordat de deur op slot gaat? Dan heeft de meerpuntssluiting aandacht nodig. Wacht niet tot hij vastloopt terwijl u buiten staat. Bel 0475 260 630, we stellen hem af of vervangen hem. De prijs hoort u vooraf en voorrijden is inbegrepen.",
+   "at": "2026-12-25T10:36:00+01:00",
+   "text": "Eerste kerstdag en u merkt in Sint Odiliënberg dat de sleutel van de achterdeur zoek is, terwijl u morgen een paar dagen weggaat? Bel 0475 260 630. We vervangen de cilinder vandaag nog, SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-dsr-7",
+   "id": "w52-dsr-7",
    "profile": "De Slotenmaker Roermond",
-   "at": "2026-12-19T10:36:00+01:00",
-   "text": "Weg met de kerstdagen en het huis in Sint Odiliënberg staat leeg? Draai de deuren op slot in plaats van ze dicht te trekken, laat binnen een lamp op een tijdschakelaar branden en leg geen sleutel onder de mat. Meer tips staan in ons blog over inbraakpreventie. Een SKG*** cilinder met kerntrekbeveiliging plaatsen we vanaf €129.",
+   "at": "2026-12-26T10:36:00+01:00",
+   "text": "Na de kerstdagen staan de dozen van nieuwe tv's en laptops bij de container. Voor wie langs loopt in Vlodrop of Herkenbosch zegt dat genoeg. In ons blog over achterdeur en schuur leest u welke ingang inbrekers het liefst kiezen en hoe u die dichtzet.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://deslotenmakerroermond.nl/blog/inbraakpreventie-tips/"
+    "url": "https://deslotenmakerroermond.nl/blog/achterdeur-schuur-beveiligen-vlodrop/"
    }
   },
   {
-   "id": "w51-heerlen-1",
+   "id": "w52-heerlen-1",
    "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-13T10:45:00+01:00",
-   "text": "Sleutels kwijtgeraakt in Kerkrade, Terwinselen of Spekholzerheide? Hing er iets aan de bos waaraan uw adres te herkennen is, vervang dan de cilinder. In ons blog leest u wanneer dat echt nodig is en waar u op let bij een nieuwe cilinder. SKG** plaatsen we vanaf €109, SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerheerlenregio.nl/blog/sleutel-kwijt-slot-vervangen-kerkrade/"
-   }
-  },
-  {
-   "id": "w51-heerlen-2",
-   "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-14T10:45:00+01:00",
-   "text": "In Grasbroek of Zeswegen de voordeur dichtgetrokken, met de sleutels nog binnen? Bel 045 200 0200, dag en nacht. Wij openen de deur meestal zonder schade, vanaf €99, en het voorrijden zit daarbij in. U hoort het bedrag voordat we vertrekken.",
+   "at": "2026-12-20T10:45:00+01:00",
+   "text": "Zondag in Hoensbroek de deur dichtgetrokken en de sleutels liggen nog op het aanrecht? Bel 045 200 0200. We openen de deur vanaf €99, meestal zonder het slot te beschadigen. Voorrijden is inbegrepen en u weet het bedrag voordat we komen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-heerlen-3",
+   "id": "w52-heerlen-2",
    "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-15T10:45:00+01:00",
-   "text": "Sleutel afgebroken in de cilinder, in Brunssum-Centrum of Langeberg? Probeer het stukje niet met een pincet te pakken, dan schuift het dieper. Bel 045 200 0200. We halen het eruit en vervangen de cilinder alleen als dat nodig is, SKG** vanaf €109. Voorrijden zit erbij en de prijs hoort u vooraf.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-heerlen-4",
-   "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-16T10:45:00+01:00",
-   "text": "Bezoek aan de kerstmarkt in Valkenburg, en bij terugkomst ligt de autosleutel in de afgesloten auto? Bel 045 200 0200. We openen uw auto zonder schade, vanaf €99 met voorrijden inbegrepen. Ook 's avonds na sluitingstijd van de markt zijn we bereikbaar en u weet vooraf wat het kost.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-heerlen-5",
-   "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-17T10:45:00+01:00",
-   "text": "Staat uw fiets bij station Heerlen of in het centrum vast met een slot waarvan de sleutel zoek is? We openen fietssloten zonder het frame te beschadigen, dag en nacht. Op onze pagina over fietsslot openen leest u hoe dat in zijn werk gaat. De prijs hoort u altijd vooraf, voorrijden inbegrepen.",
+   "at": "2026-12-21T10:45:00+01:00",
+   "text": "In Hulsberg en Arensgenhout staan veel vrijstaande huizen met een achterdeur die alleen in de klink valt. Wie even naar de schuur loopt, staat zo buiten. Ons blog legt uit wat u zelf kunt proberen en wanneer bellen de snelste weg is. Deur openen vanaf €99, voorrijden inbegrepen.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakerheerlenregio.nl/fietsslot-openen/"
+    "url": "https://slotenmakerheerlenregio.nl/blog/buitengesloten-hulsberg-arensgenhout/"
    }
   },
   {
-   "id": "w51-heerlen-6",
+   "id": "w52-heerlen-3",
    "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-18T10:45:00+01:00",
-   "text": "Een kluis in Schinveld of Jabeek waarvan de code is kwijtgeraakt of waarvan het elektronische slot niet meer reageert? We openen kluizen vanaf €159, waar het kan zonder de kluis te beschadigen. Voorrijden zit in de prijs, die u vooraf hoort. Op onze pagina over kluis openen staat welke kluizen we openen.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerheerlenregio.nl/kluis-openen/"
-   }
-  },
-  {
-   "id": "w51-heerlen-7",
-   "profile": "Slotenmaker Heerlen & Regio",
-   "at": "2026-12-19T10:45:00+01:00",
-   "text": "Vriest het in Landgraaf of Kerkrade, dan kan een buitenslot 's ochtends vastzitten. Gebruik geen kokend water en geen vlam, daarna bevriest het slot vaak juist harder. Wat slotspray of de sleutel even in de hand opwarmen helpt meestal. Blijft de deur dicht, bel 045 200 0200. We openen hem vanaf €99, voorrijden inbegrepen.",
+   "at": "2026-12-22T10:45:00+01:00",
+   "text": "Klemt de voordeur in Landgraaf of Voerendaal als het vriest, zodat u de kruk met kracht omhoog moet duwen? Dan zit de meerpuntssluiting niet meer goed. Bel 045 200 0200. We stellen hem af of vervangen hem, prijs op aanvraag en altijd vooraf, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-venlo-1",
+   "id": "w52-heerlen-4",
+   "profile": "Slotenmaker Heerlen & Regio",
+   "at": "2026-12-23T10:45:00+01:00",
+   "text": "Met de feestdagen is het een komen en gaan bij de voordeur. In Kerkrade, Gracht of Kaalheide valt een deur dan zo achter u dicht. In ons blog leest u wat u doet als de sleutel binnen ligt, en dat de prijs ook met kerst vanaf €99 is, voorrijden inbegrepen.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerheerlenregio.nl/blog/buitengesloten-kerkrade-gracht-kaalheide/"
+   }
+  },
+  {
+   "id": "w52-heerlen-5",
+   "profile": "Slotenmaker Heerlen & Regio",
+   "at": "2026-12-24T10:45:00+01:00",
+   "text": "Kerstavond in Brunssum en de sleutel is afgebroken in de cilinder? Probeer het stuk niet zelf te verwijderen. Bel 045 200 0200. We halen het eruit en openen de deur vanaf €99. Geen feestdagentarief, voorrijden inbegrepen.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-heerlen-6",
+   "profile": "Slotenmaker Heerlen & Regio",
+   "at": "2026-12-25T10:45:00+01:00",
+   "text": "Eerste kerstdag naar de familie in Valkenburg en de autosleutel blijkt op de stoel van de dichte auto te liggen? Bel 045 200 0200. We openen de auto vanaf €99 zonder schade aan ruit of lak, ook vandaag en zonder toeslag.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-heerlen-7",
+   "profile": "Slotenmaker Heerlen & Regio",
+   "at": "2026-12-26T10:45:00+01:00",
+   "text": "Tweede kerstdag buitengesloten in Schinveld of Jabeek? In ons blog leest u hoe we een deur openen zonder het slot te slopen, en wanneer een nieuwe cilinder toch beter is. Deur openen vanaf €99, ook op feestdagen, voorrijden inbegrepen.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerheerlenregio.nl/blog/buitengesloten-schinveld-deur-open/"
+   }
+  },
+  {
+   "id": "w52-venlo-1",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-13T10:54:00+01:00",
-   "text": "Hondenriem in de hand, sleutels op de kast, en de deur van uw huis in Venlo-Zuid of 't Ven is dicht? Bel 077 230 3333, ook 's nachts. We openen de deur in de meeste gevallen zonder schade, vanaf €99. Voorrijden zit erbij en de prijs noemen we voordat we vertrekken.",
+   "at": "2026-12-20T10:54:00+01:00",
+   "text": "In Arcen of Velden de deur dichtgetrokken bij het wegbrengen van het oud papier? Bel 077 230 3333. We openen de deur vanaf €99, voorrijden inbegrepen, en de prijs hoort u vooraf. Een deur die alleen in de klink zit, gaat meestal zonder schade open.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-venlo-2",
+   "id": "w52-venlo-2",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-14T10:54:00+01:00",
-   "text": "Sleutelbos verloren op de markt of onderweg naar huis in Blerick? Zat er iets aan waaraan uw adres te herleiden is, dan is een nieuwe cilinder verstandig. In ons blog leest u wanneer vervangen echt nodig is en wat SKG** (vanaf €109) en SKG*** (vanaf €129) betekent. Voorrijden is inbegrepen en de prijs weet u vooraf.",
+   "at": "2026-12-21T10:54:00+01:00",
+   "text": "Kerstinkopen in de binnenstad van Venlo of in Blerick, en thuis blijkt de sleutel nog in de jas van gisteren te zitten? In ons blog over buitengesloten in centrum en Blerick leest u wat u zelf kunt doen, ook bij een appartement met portiekdeur. Deur openen vanaf €99.",
    "cta": {
     "type": "LEARN_MORE",
-    "url": "https://slotenmakervenloregio.nl/blog/sleutel-kwijt-slot-vervangen-venlo/"
+    "url": "https://slotenmakervenloregio.nl/blog/buitengesloten-venlo-centrum-blerick/"
    }
   },
   {
-   "id": "w51-venlo-3",
+   "id": "w52-venlo-3",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-15T10:54:00+01:00",
-   "text": "Auto dicht met de sleutel erin, bij de sporthal in Tegelen of aan de Maas in Steyl? Bel 077 230 3333. We openen uw auto zonder schade, vanaf €99, voorrijden inbegrepen. Ook 's avonds en in het weekend komen we, en de prijs hoort u vooraf.",
+   "at": "2026-12-22T10:54:00+01:00",
+   "text": "Een cilinder in Tegelen die stroef draait of waarbij de sleutel blijft haken, wordt in de vorst niet beter. Bel 077 230 3333 en we vervangen hem voor het vastloopt. SKG** vanaf €109, SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-venlo-4",
+   "id": "w52-venlo-4",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-16T10:54:00+01:00",
-   "text": "Fiets vast in de stalling bij station Venlo en het sleuteltje is kwijt? Wij openen ringsloten en kettingsloten zonder schade aan frame of wiel, ook op een vervelend tijdstip. Daarna kunt u gewoon naar huis fietsen. Op onze pagina over fietsslot openen leest u hoe het werkt, en de prijs hoort u vooraf.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakervenloregio.nl/fietsslot-openen/"
-   }
-  },
-  {
-   "id": "w51-venlo-5",
-   "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-17T10:54:00+01:00",
-   "text": "Ingebroken in Klingerberg of Vastenavondkamp in Blerick? De eerste nacht wilt u vooral een deur die weer goed op slot gaat. Wij komen dag en nacht, herstellen het slot of plaatsen een SKG*** cilinder met kerntrekbeveiliging vanaf €129. In ons blog leest u welke stappen u die eerste nacht het best zet.",
+   "at": "2026-12-23T10:54:00+01:00",
+   "text": "Rond de jaarwisseling is het inbraakrisico hoger, omdat veel huizen leeg staan. Is er bij u in Venlo, Blerick of Tegelen ingebroken? Ons blog zet op een rij wat u de eerste nacht doet: eerst de politie, dan de deur weer dicht. We maken een noodafsluiting en zetten nieuwe cilinders.",
    "cta": {
     "type": "LEARN_MORE",
     "url": "https://slotenmakervenloregio.nl/blog/na-inbraak-venlo-eerste-nacht/"
    }
   },
   {
-   "id": "w51-venlo-6",
+   "id": "w52-venlo-5",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-18T10:54:00+01:00",
-   "text": "In Tegelen of Steyl de sleutel afgebroken in de voordeur? Haal het stukje er niet met een schaar of mesje uit. Bel 077 230 3333. We verwijderen het stuk zonder het slot te slopen en plaatsen alleen een nieuwe SKG** cilinder als dat echt moet, vanaf €109. Voorrijden zit in de prijs, die u vooraf hoort.",
+   "at": "2026-12-24T10:54:00+01:00",
+   "text": "Kerstavond in Belfeld en de voordeur valt dicht terwijl u de laatste boodschappen uit de auto haalt? Bel 077 230 3333. We openen de deur ook vanavond vanaf €99, zonder feestdagentarief en met voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-venlo-7",
+   "id": "w52-venlo-6",
    "profile": "Slotenmaker Venlo en Regio",
-   "at": "2026-12-19T10:54:00+01:00",
-   "text": "Gaat u met kerst een paar dagen weg uit Venlo-Noord of Venlo-Oost? Draai de deur echt op slot, zet een lamp op een tijdschakelaar en vraag de buren de brievenbus leeg te halen. Merkt u dat de cilinder los zit of ver uitsteekt, bel 077 230 3333. Een SKG*** cilinder met kerntrekbeveiliging plaatsen we vanaf €129.",
+   "at": "2026-12-25T10:54:00+01:00",
+   "text": "Eerste kerstdag buitengesloten in Tegelen of Steyl? In ons blog leest u welke deuren vaak zonder schade opengaan en wat u in de tussentijd kunt doen. Ook vandaag openen we de deur vanaf €99, voorrijden inbegrepen.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakervenloregio.nl/blog/buitengesloten-tegelen-steyl/"
+   }
+  },
+  {
+   "id": "w52-venlo-7",
+   "profile": "Slotenmaker Venlo en Regio",
+   "at": "2026-12-26T10:54:00+01:00",
+   "text": "Tweede kerstdag naar het bos bij Arcen en daarna staat u bij de auto met de sleutel binnen? Bel 077 230 3333. We openen de auto vanaf €99 zonder schade, ook vandaag. Prijs vooraf, voorrijden inbegrepen.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-lokaal-1",
+   "id": "w52-lokaal-1",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-13T11:12:00+01:00",
-   "text": "Bij het station in Swalmen even uitgestapt en de autodeuren zijn dicht, terwijl de sleutels nog op de bijrijdersstoel liggen? Wij krijgen het portier open zonder breekwerk, vanaf €99 en ook midden in de nacht. Dat bedrag hoort u voordat we komen, voorrijden zit erin. Meer uitleg vindt u op onze pagina over auto openen.",
+   "at": "2026-12-20T11:12:00+01:00",
+   "text": "In Swalmen of Asselt de voordeur dichtgetrokken, sleutels binnen? Bel 0475 304 300. We openen de deur vanaf €99 en voorrijden zit erbij. U hoort de prijs voordat we vertrekken, ook 's avonds of op zondag.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondlokaal.nl/auto-openen/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-lokaal-2",
+   "id": "w52-lokaal-2",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-14T11:12:00+01:00",
-   "text": "Na een inbraak in Roermond-Oost is de deur vaak niet meer goed dicht te krijgen. Laat de politie eerst sporen bekijken en bel daarna 0475 304 300. Wij herstellen het slot of plaatsen een cilinder die niet uit de deur te trekken is, SKG*** vanaf €129. Voor de verzekering krijgt u een duidelijke factuur. Voorrijden zit erbij.",
+   "at": "2026-12-21T11:12:00+01:00",
+   "text": "Een paar dagen weg met kerst? Laat in Roermond en omgeving geen lege indruk achter: tijdschakelaar op een lamp, post laten weghalen, en de voordeur op het nachtslot in plaats van alleen dichtgetrokken. In ons blog staan meer tips die weinig kosten en wel helpen.",
    "cta": {
-    "type": "CALL"
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondlokaal.nl/blog/inbraak-voorkomen-tips/"
    }
   },
   {
-   "id": "w51-lokaal-3",
+   "id": "w52-lokaal-3",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-15T11:12:00+01:00",
-   "text": "Een stuk sleutel vast in de voordeur, in Herten of Ool? Pak het niet met een tang, daarmee breekt het vaak nog verder af. Ons gereedschap haalt het er meestal heel uit, en alleen een beschadigde cilinder vervangen we, SKG** vanaf €109. U hoort de prijs vooraf, voorrijden is meegerekend. Op de pagina over een afgebroken sleutel leest u hoe we het aanpakken.",
+   "at": "2026-12-22T11:12:00+01:00",
+   "text": "Een voordeur in Maasniel waarvan de cilinder uitsteekt, is met het juiste gereedschap in een minuut open te breken. Bel 0475 304 300 voor een SKG*** cilinder met kerntrekbeveiliging, vanaf €129. Voorrijden is inbegrepen en de prijs hoort u vooraf.",
    "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondlokaal.nl/sleutel-afgebroken/"
+    "type": "CALL"
    }
   },
   {
-   "id": "w51-lokaal-4",
+   "id": "w52-lokaal-4",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-16T11:12:00+01:00",
-   "text": "Valt de voordeur in Maasniel niet meer vanzelf in het slot, of moet u flink duwen voordat de sleutel draait? Vaak zit de meerpuntssluiting dan net niet meer goed. Bel 0475 304 300. We stellen hem bij of vervangen het slot, met de prijs vooraf en voorrijden inbegrepen, ook op zaterdag.",
+   "at": "2026-12-23T11:12:00+01:00",
+   "text": "Woont u in Melick of Herkenbosch? Op onze pagina voor Melick leest u wat we daar doen: deur openen, sloten vervangen, sleutel uit het slot halen. Deur openen kost vanaf €99, voorrijden inbegrepen, dag en nacht.",
    "cta": {
-    "type": "CALL"
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondlokaal.nl/slotenmaker-melick/"
    }
   },
   {
-   "id": "w51-lokaal-5",
+   "id": "w52-lokaal-5",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-17T11:12:00+01:00",
-   "text": "In Boukoul of Swalmen de voordeur achter u dichtgetrokken? Bel 0475 304 300, ook 's nachts en in het weekend. Wij openen de meeste deuren zonder schade, vanaf €99. Voorrijden is inbegrepen en het bedrag hoort u voordat we de auto instappen.",
+   "at": "2026-12-24T11:12:00+01:00",
+   "text": "Kerstavond in Herten en het bezoek is net binnen, maar u staat met de laatste tassen buiten voor een dichte deur? Bel 0475 304 300. Ook vanavond openen we de deur vanaf €99, zonder toeslag.",
    "cta": {
     "type": "CALL"
    }
   },
   {
-   "id": "w51-lokaal-6",
+   "id": "w52-lokaal-6",
    "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-18T11:12:00+01:00",
-   "text": "Fiets op slot in Maasniel en het sleuteltje is weg? Bel 0475 304 300. We openen ringsloten en kettingsloten zonder het frame te beschadigen, zodat u gewoon naar huis kunt fietsen. Wat het kost hoort u aan de telefoon, nog voordat we komen. Ook 's avonds bereikbaar.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-lokaal-7",
-   "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-19T11:12:00+01:00",
-   "text": "Verhuisd naar Herten en twijfelt u tussen twee soorten cilinders? In ons blog leggen we uit waarin een cilinder met twee sterren verschilt van een met drie sterren en kerntrekbeveiliging. Wij plaatsen SKG** vanaf €109 en SKG*** vanaf €129, voorrijden inbegrepen, met de prijs vooraf. Zo past een sleutel van de vorige bewoners nergens meer.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondlokaal.nl/blog/skg-cilinder-welke-kiezen/"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-1",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-13T11:30:00+01:00",
-   "text": "Halverwege het omdraaien breekt de sleutel af in de deur van uw huis in Maasniel? Bel Slotenmaker Roermond op 0475 304 888. Laat het stuk zitten, dan halen wij het eruit zonder het slot te vernielen. Moet de cilinder toch vervangen worden, dan kost een SKG** cilinder vanaf €109. Voorrijden inbegrepen, prijs vooraf.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-2",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-14T11:30:00+01:00",
-   "text": "Deur dicht in de binnenstad van Roermond, bij de Roerkade of rond de Munsterkerk? Slotenmaker Roermond komt dag en nacht en opent een dichtgevallen deur meestal zonder schade, vanaf €99. Voorrijden zit in de prijs en die hoort u vooraf. Op onze website leest u wat we nog meer voor u doen.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondcentraal.nl/"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-3",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-15T11:30:00+01:00",
-   "text": "Wil de kruk van uw voordeur in De Kemp nog maar net omhoog? Dan is de meerpuntssluiting versleten of staat hij scheef. Bel 0475 304 888, dan stellen we hem af of plaatsen we een nieuwe. Voorrijden is inbegrepen en u weet vooraf wat het kost.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-4",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-16T11:30:00+01:00",
-   "text": "Inbraak in een woning of winkel in het centrum van Roermond? Slotenmaker Roermond maakt de deur dezelfde dag of nacht weer afsluitbaar en plaatst een cilinder met kerntrekbeveiliging, SKG*** vanaf €129. U krijgt een factuur voor uw verzekeraar en de prijs hoort u vooraf. Kijk op onze website hoe we na een inbraak te werk gaan.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondcentraal.nl/"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-5",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-17T11:30:00+01:00",
-   "text": "Pas de sleutels gekregen van een woning in Hatenboer of elders in Maasniel? Laat Slotenmaker Roermond de cilinders vervangen, dan passen sleutels van vorige bewoners nergens meer. SKG** vanaf €109, SKG*** met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen. Bel 0475 304 888 voor een afspraak.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-6",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-18T11:30:00+01:00",
-   "text": "Op de parkeerplaats bij het station of aan de Kapellerlaan staat uw auto op slot, met de sleutelbos nog in de bekerhouder? Slotenmaker Roermond rijdt naar u toe en opent het portier vanaf €99, voorrijden meegerekend. We werken met speciaal gereedschap, zonder krassen. Op onze website leest u meer over onze hulp.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondcentraal.nl/"
-   }
-  },
-  {
-   "id": "w51-roermondcentraal-7",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-19T11:30:00+01:00",
-   "text": "Werkt u bij het Designer Outlet of in de binnenstad en is het sleuteltje van uw fietsslot zoek? Bel 0475 304 888. Slotenmaker Roermond opent het slot zonder de fiets te beschadigen, ook na sluitingstijd van de winkels. U hoort vooraf wat het kost, zodat u niet voor verrassingen staat.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-1",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-13T11:36:00+01:00",
-   "text": "Voordelig betekent bij ons: één vaste prijs die u vooraf hoort, en gewoon vakwerk. Auto op slot met de sleutels binnen in Blerick? Bel 077 230 3337. Auto openen kost vanaf €99, voorrijden inbegrepen, en we doen het zonder schade aan slot of ruit.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-2",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-14T11:36:00+01:00",
-   "text": "Afgebroken sleutel in Tegelen? Wij halen het stuk eruit voor een vaste prijs die u vooraf weet. Vaak blijft de cilinder heel. Moet hij toch vervangen worden, dan plaatsen we een SKG** cilinder vanaf €109, dezelfde kwaliteit als elders, alleen zonder toeslagen achteraf. Voorrijden is inbegrepen. Op onze website leest u hoe we werken.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakervenlovoordelig.nl/"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-3",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-15T11:36:00+01:00",
-   "text": "Deur dichtgevallen in Belfeld, met de sleutels nog op de keukentafel? Bel 077 230 3337. Deur openen kost vanaf €99, inclusief voorrijden. Die prijs hoort u aan de telefoon en daar blijft het bij. We werken netjes en openen de meeste deuren zonder schade, dag en nacht.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-4",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-16T11:36:00+01:00",
-   "text": "Klemt de meerpuntssluiting van uw voordeur in Blerick, zodat u de kruk met twee handen omhoog moet duwen? Bel 077 230 3337. We stellen hem bij of vervangen hem voor een vaste prijs die u vooraf weet. Voordelig, maar met hetzelfde degelijke sluitwerk als bij elke goede slotenmaker. Voorrijden zit erbij.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-5",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-17T11:36:00+01:00",
-   "text": "Een kluis laten openen in Venlo hoeft geen verrassing op de rekening te geven. Wij openen kluizen vanaf €159 en noemen de prijs voordat we komen, voorrijden inbegrepen. We werken zorgvuldig, zodat de kluis waar het kan daarna weer bruikbaar is. Kijk op onze website wat we verder doen in Venlo, Blerick, Tegelen en Belfeld.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakervenlovoordelig.nl/"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-6",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-18T11:36:00+01:00",
-   "text": "Fietssleutel kwijt in de binnenstad van Venlo? Bel 077 230 3337. We openen het fietsslot zonder de fiets te beschadigen, voor een vaste prijs die u vooraf hoort. Voorrijden rekenen we niet apart. Voordelig is bij ons geen ander woord voor haastig: we nemen de tijd om het netjes te doen.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-venlovoordelig-7",
-   "profile": "Slotenmaker Venlo Voordelig",
-   "at": "2026-12-19T11:36:00+01:00",
-   "text": "Na een inbraak in Tegelen of Steyl wilt u snel weer een deur die dicht kan, zonder dat de rekening tegenvalt. Wij maken de woning dezelfde dag of nacht weer afsluitbaar en plaatsen zo nodig een SKG*** cilinder met kerntrekbeveiliging vanaf €129. Vaste prijs vooraf, voorrijden inbegrepen. Meer over onze werkwijze leest u op onze website.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakervenlovoordelig.nl/"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-1",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-13T11:42:00+01:00",
-   "text": "Valt de voordeur in Sint Pieter, aan de voet van de Sint-Pietersberg, in het slot terwijl u nog op de stoep staat? Bel Slotenmaker Maastricht op 043 200 5777. We openen de deur zo dat slot en deur heel blijven, vanaf €99. Voorrijden hoort bij de prijs en die weet u voordat we rijden.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-2",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-14T11:42:00+01:00",
-   "text": "Een afgebroken sleutel in de voordeur van een bovenwoning in Wyck, vlak bij de Rechtstraat? Laat het stukje zitten en probeer het niet met een pincet. Bel 043 200 5777, dan verwijderen we het en kijken we of de cilinder nog goed is. Is vervanging nodig, dan kost een SKG** cilinder vanaf €109, voorrijden inbegrepen en met de prijs vooraf.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-3",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-15T11:42:00+01:00",
-   "text": "Auto geparkeerd in de garage onder het Vrijthof en de sleutel ligt nog op de passagiersstoel? Bel 043 200 5777. Slotenmaker Maastricht komt naar de parkeergarage en opent de auto zonder schade, vanaf €99 met voorrijden inbegrepen. Ook 's avonds en in het weekend, en u hoort vooraf wat het kost.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-4",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-16T11:42:00+01:00",
-   "text": "Net ingetrokken in een huis in het Jekerkwartier? Een nieuwe cilinder in de voordeur geeft zekerheid dat alleen u nog binnen kunt. SKG** kost vanaf €109, met kerntrekbeveiliging SKG*** vanaf €129, inclusief voorrijden en plaatsen. Bel 043 200 5777 voor een afspraak op een tijd die u past.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-5",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-17T11:42:00+01:00",
-   "text": "Moet de deurkruk van uw huis in Wyck steeds verder omhoog voordat de deur op slot gaat? Dan klemt de meerpuntssluiting, vaak omdat de deur iets is gezakt. Bel Slotenmaker Maastricht op 043 200 5777. We stellen de sluiting af of vervangen hem en noemen de prijs voordat we beginnen. Voorrijden is inbegrepen.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-6",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-18T11:42:00+01:00",
-   "text": "Fietssleutel kwijt na het winkelen in het centrum, terwijl de fiets met een ringslot vaststaat bij de Maas of in een stalling? Bel 043 200 5777. We openen het slot zonder de fiets te beschadigen en zeggen vooraf wat het kost. Dag en nacht bereikbaar, ook als u er pas laat achter komt.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-maastrichtcentraal-7",
-   "profile": "Slotenmaker Maastricht",
-   "at": "2026-12-19T11:42:00+01:00",
-   "text": "Met de kerstvakantie een paar dagen weg uit Sint Pieter of de binnenstad? Draai de voordeur echt op slot in plaats van hem alleen dicht te trekken, want een deur die alleen in de dagschoot zit, is snel open. Leg geen reservesleutel onder de mat. Twijfelt u aan uw cilinder, bel 043 200 5777. SKG*** met kerntrekbeveiliging plaatsen we vanaf €129.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-1",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-13T11:48:00+01:00",
-   "text": "Pas verhuisd naar Holtum? Slotenmaker Sittard vervangt de cilinders van uw buitendeuren, zodat sleutels van vorige bewoners niet meer passen. Een SKG** cilinder kost vanaf €109, met kerntrekbeveiliging SKG*** vanaf €129, plaatsen en voorrijden inbegrepen. Bel 046 206 0333 en we spreken een moment af dat u uitkomt.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-2",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-14T11:48:00+01:00",
-   "text": "Auto in een parkeergarage in het centrum van Sittard op slot, met de sleutels nog in het contact? Bel 046 206 0333. Slotenmaker Sittard opent de auto zonder schade, vanaf €99 en met voorrijden inbegrepen. Ook na sluitingstijd van de winkels en in het weekend zijn we bereikbaar, en de prijs hoort u vooraf.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-3",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-15T11:48:00+01:00",
-   "text": "In Vrangendael of Hoogveld de deur achter u dichtgetrokken, met de sleutels nog op tafel? Bel 046 206 0333, dag en nacht. Wij openen een dichtgevallen deur meestal zonder schade, vanaf €99. Voorrijden zit in de prijs en u weet vooraf waar u aan toe bent.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-4",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-16T11:48:00+01:00",
-   "text": "Een opengebroken achterdeur in Born of Buchten? Laat de politie eerst kijken en bel dan Slotenmaker Sittard op 046 206 0333. Diezelfde dag of nacht zorgen we dat het huis weer dicht kan. Een cilinder met kerntrekbeveiliging, SKG*** vanaf €129, maakt de deur sterker dan hij was. Voor de verzekeraar krijgt u een overzicht van het werk.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-5",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-17T11:48:00+01:00",
-   "text": "Afgebroken sleutel in het slot van de voordeur in Holtum? Laat het stukje zitten en probeer niet verder te draaien. Bel 046 206 0333. We halen het eruit en vervangen de cilinder alleen als hij beschadigd is, SKG** vanaf €109. Voorrijden zit erbij, de prijs hoort u vooraf, ook 's avonds.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-6",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-18T11:48:00+01:00",
-   "text": "Draait de sleutel wel, maar blijft de voordeur in Sanderbout of Kemperkoul los in de sponning hangen? Dan grijpen de haken van de meerpuntssluiting niet meer goed. Bel Slotenmaker Sittard op 046 206 0333. We stellen de sluiting af of vervangen hem, met de prijs vooraf en voorrijden inbegrepen.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51-sittardcentraal-7",
-   "profile": "Slotenmaker Sittard",
-   "at": "2026-12-19T11:48:00+01:00",
-   "text": "Gaat de kluis in uw winkel of kantoor in het centrum van Sittard niet meer open, omdat de sleutel zoek is of de code niet meer werkt? Slotenmaker Sittard opent kluizen vanaf €159, waar het kan zo dat de kluis daarna bruikbaar blijft. Bel 046 206 0333. Voorrijden is inbegrepen en de prijs hoort u voordat we beginnen.",
-   "cta": {
-    "type": "CALL"
-   }
-  },
-  {
-   "id": "w51x-roermondcentraal-feestdagen",
-   "profile": "Slotenmaker Roermond",
-   "at": "2026-12-19T15:10:00+01:00",
-   "text": "Weg met kerst of oud en nieuw? Inbrekers zoeken in Roermond juist nu de makkelijkste deur in de straat. Steekt uw cilinder uit het beslag, dan is hij snel afgebroken. Wij plaatsen een SKG***-cilinder met kerntrekbeveiliging vanaf €129, voorrijkosten inbegrepen. Ook op de feestdagen, 24/7 en op afspraak. Bel 0475 304 888.",
-   "cta": {
-    "type": "LEARN_MORE",
-    "url": "https://slotenmakerroermondcentraal.nl/blog/inbraak-feestdagen-roermond/"
-   },
-   "image": "C:\\Users\\AEzza\\Downloads\\Slotenmakers AI\\_klaar\\slotenmaker-roermond\\2026-12-19-slot-vervangen-feestdagen-roermond.jpg"
-  },
-  {
-   "id": "w51x-lokaal-kerst",
-   "profile": "Slotenmaker Roermond Lokaal",
-   "at": "2026-12-19T15:40:00+01:00",
-   "text": "Kerstboodschappen binnen, even de container buiten zetten, en de deur valt achter u dicht? Bel 0475 304 300. We openen uw deur in Roermond vanaf €99, voorrijkosten inbegrepen. Op kerstavond, eerste en tweede kerstdag en oudejaarsavond geldt dezelfde vanafprijs. Valt de deur alleen in de klink, dan gaat hij bijna altijd open zonder schade.",
+   "at": "2026-12-25T11:12:00+01:00",
+   "text": "Eerste kerstdag even naar buiten en de deur valt achter u dicht? In ons blog over buitengesloten met kerst in Roermond leest u wat u kunt doen en wat het kost. Ook vandaag vanaf €99, voorrijden inbegrepen, geen feestdagentarief.",
    "cta": {
     "type": "LEARN_MORE",
     "url": "https://slotenmakerroermondlokaal.nl/blog/buitengesloten-kerst-roermond/"
-   },
-   "image": "C:\\Users\\AEzza\\Downloads\\Slotenmakers AI\\_klaar\\slotenmaker-roermond-lokaal\\2026-12-19-buitengesloten-kerstavond-roermond.jpg"
+   }
+  },
+  {
+   "id": "w52-lokaal-7",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-26T11:12:00+01:00",
+   "text": "Tweede kerstdag de sleutel afgebroken in de voordeur in Roermond-Oost? Laat het stuk zitten. Bel 0475 304 300, dan halen we het eruit en openen we de deur vanaf €99. Voorrijden zit erbij, ook vandaag.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-1",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-20T11:30:00+01:00",
+   "text": "Zondagmiddag in Linne of Montfort buitengesloten? Bel Slotenmaker Roermond op 0475 304 888. Deur openen kost vanaf €99, voorrijden inbegrepen, en u weet de prijs voordat we rijden. Valt de deur alleen in de klink, dan krijgen we hem meestal open zonder dat het slot vervangen hoeft te worden.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-2",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-21T11:30:00+01:00",
+   "text": "Tussen kerst en oud en nieuw staan in Roermond veel huizen een paar dagen leeg. In ons blog over inbraak rond de feestdagen leest u waar inbrekers op letten en wat u voor vertrek regelt. Een kerntrekbeveiligde SKG*** cilinder plaatsen we vanaf €129.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondcentraal.nl/blog/inbraak-feestdagen-roermond/"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-3",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-22T11:30:00+01:00",
+   "text": "Hangt de voordeur in Herten scheef in de sponning, zodat het slot alleen dicht gaat als u hard trekt? Bel 0475 304 888. We kijken of afstellen genoeg is of dat het slot vervangen moet worden. Prijs vooraf, voorrijden inbegrepen.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-4",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-23T11:30:00+01:00",
+   "text": "Buitengesloten in de binnenstad van Roermond of in de Kemp? In ons blog leest u wat u eerst zelf nagaat: een andere deur, een reservesleutel bij buren, de verhuurder. Lukt dat niet, dan openen we de deur vanaf €99, voorrijden inbegrepen.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondcentraal.nl/blog/buitengesloten-in-roermond-wat-nu/"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-5",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-24T11:30:00+01:00",
+   "text": "Kerstavond in Swalmen en de autosleutel ligt in de dichte auto, terwijl u nog naar de nachtmis wilde? Bel 0475 304 888. We openen de auto vanaf €99 zonder schade aan ruit, lak of rubbers. Ook op kerstavond rekenen we geen toeslag en is voorrijden inbegrepen.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-6",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-25T11:30:00+01:00",
+   "text": "Eerste kerstdag in Maasniel buitengesloten, terwijl het eten op tafel moet? Bel 0475 304 888. We komen ook vandaag en openen de deur vanaf €99, meestal zonder schade aan het slot. Voorrijden is inbegrepen en de prijs hoort u vooraf.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-roermondcentraal-7",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-26T11:30:00+01:00",
+   "text": "Herkenbosch ligt net buiten Roermond, maar we zijn er net zo snel. Op onze pagina voor Herkenbosch leest u wat we daar doen, van deur openen vanaf €99 tot nieuwe cilinders vanaf €109, ook tussen kerst en oud en nieuw.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondcentraal.nl/slotenmaker-herkenbosch/"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-1",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-20T11:36:00+01:00",
+   "text": "Buitengesloten in Steyl of Tegelen en geen zin in een verrassing op de rekening? Bel 077 230 3337. Deur openen kost vanaf €99, voorrijden inbegrepen, en die prijs hoort u voordat we komen. Komt er toch iets bij, zoals een nieuwe cilinder, dan overleggen we dat eerst met u.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-2",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-21T11:36:00+01:00",
+   "text": "Wat kost een slotenmaker in Venlo met kerst? Bij ons hetzelfde als op elke andere dag. In ons blog staan de vanafprijzen op een rij: deur openen vanaf €99, nieuwe SKG** cilinder vanaf €109, kluis openen vanaf €159. Voorrijden is inbegrepen.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakervenlovoordelig.nl/blog/wat-kost-een-slotenmaker-in-venlo/"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-3",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-22T11:36:00+01:00",
+   "text": "Een oude cilinder in Blerick die al bij de vorige bewoners in de deur zat? Dan weet u niet wie er nog een sleutel heeft. Bel 077 230 3337. Een nieuwe SKG** cilinder kost vanaf €109, voorrijden inbegrepen, prijs vooraf.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-4",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-23T11:36:00+01:00",
+   "text": "Inbraakpreventie hoeft niet duur te zijn. Voor u met de feestdagen weggaat uit Venlo kunt u met een paar kleine dingen al veel doen. In ons blog leest u welke maatregelen weinig kosten en waar een kerntrekbeveiligde cilinder vanaf €129 echt verschil maakt.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakervenlovoordelig.nl/blog/goedkoop-huis-beveiligen-venlo/"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-5",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-24T11:36:00+01:00",
+   "text": "Kerstavond in Belfeld en de deur zit dicht met de sleutels binnen, terwijl de familie onderweg is? Bel 077 230 3337. Ook vanavond openen we de deur vanaf €99, zonder toeslag en met voorrijden inbegrepen. De prijs hoort u voordat we rijden.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-6",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-25T11:36:00+01:00",
+   "text": "Eerste kerstdag in Venlo-Zuid de autosleutel in de dichte auto laten liggen? Bel 077 230 3337. We openen de auto vanaf €99 zonder schade aan ruit of lak, ook vandaag, voor dezelfde prijs als altijd. Voorrijden is inbegrepen en u hoort het bedrag vooraf.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-venlovoordelig-7",
+   "profile": "Slotenmaker Venlo Voordelig",
+   "at": "2026-12-26T11:36:00+01:00",
+   "text": "Tweede kerstdag buitengesloten in Belfeld? In ons blog leest u wat u in de tussentijd kunt doen en hoe we de deur openen zonder het slot kapot te maken. Deur openen vanaf €99, voorrijden inbegrepen, ook vandaag.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakervenlovoordelig.nl/blog/buitengesloten-belfeld/"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-1",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-20T11:42:00+01:00",
+   "text": "Buitengesloten in Scharn of Heer op zondagochtend? Bel Slotenmaker Maastricht op 043 200 5777. We openen de deur vanaf €99, meestal zonder schade aan het slot. Voorrijden is inbegrepen en u weet de prijs voordat we rijden.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-2",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-21T11:42:00+01:00",
+   "text": "In december is het vroeg donker en staan veel huizen in Maastricht overdag leeg. Een deur die alleen is dichtgetrokken, is dan een makkelijk doelwit. Bel 043 200 5777 voor een SKG*** cilinder met kerntrekbeveiliging vanaf €129, voorrijden inbegrepen.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-3",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-22T11:42:00+01:00",
+   "text": "Een kluis in uw woning in Randwyck waarvan u de code bent vergeten? Bel 043 200 5777. We openen kluizen vanaf €159, met de prijs vooraf en voorrijden inbegrepen. Neem een bewijs mee dat de kluis van u is.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-4",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-23T11:42:00+01:00",
+   "text": "Sleutel afgebroken in de voordeur in Mariaberg of Brusselsepoort? Trek niet aan het stukje dat eruit steekt. Bel 043 200 5777. We halen het eruit en kijken of de cilinder nog goed is, vanaf €99, voorrijden inbegrepen.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-5",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-24T11:42:00+01:00",
+   "text": "Kerstavond in Sint Pieter en de deur valt dicht terwijl u nog even de kerstverlichting buiten aanzet? Bel 043 200 5777. Ook vanavond openen we de deur vanaf €99, zonder toeslag en met voorrijden inbegrepen. Een deur die alleen in de klink valt, gaat meestal open zonder schade.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-6",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-25T11:42:00+01:00",
+   "text": "Eerste kerstdag op bezoek in Wyck en bij terugkomst ligt de autosleutel in de dichte auto? Bel 043 200 5777. We openen de auto vanaf €99 zonder schade aan ruit of lak, ook vandaag, voorrijden inbegrepen. U hoort de prijs voordat we vertrekken.",
+   "cta": {
+    "type": "CALL"
+   }
+  },
+  {
+   "id": "w52-maastrichtcentraal-7",
+   "profile": "Slotenmaker Maastricht",
+   "at": "2026-12-26T11:42:00+01:00",
+   "text": "Tweede kerstdag merkt u dat de sleutel van de voordeur zoek is? Bel 043 200 5777. We zetten in Maastricht dezelfde dag nog een nieuwe cilinder, SKG** vanaf €109. Dan weet u zeker dat een verloren sleutel niet meer past. Geen feestdagentarief, prijs vooraf.",
+   "cta": {
+    "type": "CALL"
+   }
   }
  ]
 }
