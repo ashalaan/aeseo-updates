@@ -1,5 +1,5 @@
 {
- "version": "2026-w51-v2",
+ "version": "2026-w51-v2-img1",
  "generated": "2026-12-12",
  "by": "Claude",
  "approve": [
@@ -827,7 +827,8 @@
    "cta": {
     "type": "LEARN_MORE",
     "url": "https://slotenmakerroermondlokaal.nl/blog/buitengesloten-kerst-roermond/"
-   }
+   },
+   "image": "C:\\Users\\AEzza\\Downloads\\Slotenmakers AI\\_klaar\\slotenmaker-roermond-lokaal\\2026-12-19-buitengesloten-kerstavond-roermond.jpg"
   }
  ]
 }
