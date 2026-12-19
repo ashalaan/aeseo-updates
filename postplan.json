@@ -1,5 +1,5 @@
 {
- "version": "2026-w51-v1",
+ "version": "2026-w51-v2",
  "generated": "2026-12-12",
  "by": "Claude",
  "approve": [
@@ -806,6 +806,27 @@
    "text": "Gaat de kluis in uw winkel of kantoor in het centrum van Sittard niet meer open, omdat de sleutel zoek is of de code niet meer werkt? Slotenmaker Sittard opent kluizen vanaf €159, waar het kan zo dat de kluis daarna bruikbaar blijft. Bel 046 206 0333. Voorrijden is inbegrepen en de prijs hoort u voordat we beginnen.",
    "cta": {
     "type": "CALL"
+   }
+  },
+  {
+   "id": "w51x-roermondcentraal-feestdagen",
+   "profile": "Slotenmaker Roermond",
+   "at": "2026-12-19T15:10:00+01:00",
+   "text": "Weg met kerst of oud en nieuw? Inbrekers zoeken in Roermond juist nu de makkelijkste deur in de straat. Steekt uw cilinder uit het beslag, dan is hij snel afgebroken. Wij plaatsen een SKG***-cilinder met kerntrekbeveiliging vanaf €129, voorrijkosten inbegrepen. Ook op de feestdagen, 24/7 en op afspraak. Bel 0475 304 888.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondcentraal.nl/blog/inbraak-feestdagen-roermond/"
+   },
+   "image": "C:\\Users\\AEzza\\Downloads\\Slotenmakers AI\\_klaar\\slotenmaker-roermond\\2026-12-19-slot-vervangen-feestdagen-roermond.jpg"
+  },
+  {
+   "id": "w51x-lokaal-kerst",
+   "profile": "Slotenmaker Roermond Lokaal",
+   "at": "2026-12-19T15:40:00+01:00",
+   "text": "Kerstboodschappen binnen, even de container buiten zetten, en de deur valt achter u dicht? Bel 0475 304 300. We openen uw deur in Roermond vanaf €99, voorrijkosten inbegrepen. Op kerstavond, eerste en tweede kerstdag en oudejaarsavond geldt dezelfde vanafprijs. Valt de deur alleen in de klink, dan gaat hij bijna altijd open zonder schade.",
+   "cta": {
+    "type": "LEARN_MORE",
+    "url": "https://slotenmakerroermondlokaal.nl/blog/buitengesloten-kerst-roermond/"
    }
   }
  ]
